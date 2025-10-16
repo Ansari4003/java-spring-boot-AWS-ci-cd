@@ -89,6 +89,7 @@
                 </configuration>
             </plugin>
         </plugins>
+        <finalName>cicdtask</finalName>
     </build>
 
 </project>
